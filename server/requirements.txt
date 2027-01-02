@@ -1,0 +1,11 @@
+langgraph
+langchain
+langchain-groq
+langchain-community
+langchain-tavily
+ipykernel
+python-dotenv
+tavily-python
+requests
+fastapi
+uvicorn
